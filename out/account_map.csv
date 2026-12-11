@@ -1,0 +1,10 @@
+SubAccountId,BusinessUnit
+100000000000,lift-tickets
+100000001111,rentals
+100000002222,lodging
+100000003333,payments
+100000004444,data-platform
+100000005555,ml-personalization
+100000006666,web-mobile
+100000007777,corporate-it
+199999999999,shared-network

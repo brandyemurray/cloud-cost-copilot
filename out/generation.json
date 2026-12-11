@@ -1,0 +1,12 @@
+{
+  "rows": 305670,
+  "start": "2024-12-01",
+  "end": "2026-11-30",
+  "savings_plan_commit_per_hour": 35.78,
+  "assumptions": {
+    "savings_plan_discount": 0.28,
+    "existing_sp_coverage": 0.35,
+    "splunk_price_per_gb": 0.4,
+    "splunk_forward_share": 0.6
+  }
+}

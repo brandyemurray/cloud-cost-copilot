@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+out/proposals.db
+out/focus_billing.parquet

@@ -1,0 +1,282 @@
+{
+  "source": "FinOps Foundation FOCUS-Sample-Data, FOCUS-1.0/focus_sample_100000.csv.gz (CC BY 4.0)",
+  "rows_in_sample": 100000,
+  "providers": {
+    "AWS": 94351,
+    "Microsoft": 4964,
+    "Oracle": 683,
+    "Google Cloud": 2
+  },
+  "instances": {
+    "c5.2xlarge": {
+      "price_per_hour": 0.34,
+      "weight": 0.21897,
+      "gpu": false
+    },
+    "g5.4xlarge": {
+      "price_per_hour": 1.624,
+      "weight": 0.0973,
+      "gpu": true
+    },
+    "c5.12xlarge": {
+      "price_per_hour": 2.04,
+      "weight": 0.07629,
+      "gpu": false
+    },
+    "m5.2xlarge": {
+      "price_per_hour": 0.404,
+      "weight": 0.0743,
+      "gpu": false
+    },
+    "c5.large": {
+      "price_per_hour": 0.097,
+      "weight": 0.06972,
+      "gpu": false
+    },
+    "t3.medium": {
+      "price_per_hour": 0.0416,
+      "weight": 0.06161,
+      "gpu": false
+    },
+    "m5.xlarge": {
+      "price_per_hour": 0.192,
+      "weight": 0.05783,
+      "gpu": false
+    },
+    "t2.medium": {
+      "price_per_hour": 0.0464,
+      "weight": 0.0314,
+      "gpu": false
+    },
+    "c5.4xlarge": {
+      "price_per_hour": 0.68,
+      "weight": 0.03089,
+      "gpu": false
+    },
+    "t2.micro": {
+      "price_per_hour": 0.0116,
+      "weight": 0.02959,
+      "gpu": false
+    },
+    "g3.4xlarge": {
+      "price_per_hour": 1.14,
+      "weight": 0.02884,
+      "gpu": true
+    },
+    "t3.micro": {
+      "price_per_hour": 0.012,
+      "weight": 0.0249,
+      "gpu": false
+    },
+    "m5.large": {
+      "price_per_hour": 0.096,
+      "weight": 0.02107,
+      "gpu": false
+    },
+    "t3.large": {
+      "price_per_hour": 0.0832,
+      "weight": 0.02062,
+      "gpu": false
+    },
+    "c5d.4xlarge": {
+      "price_per_hour": 1.504,
+      "weight": 0.01676,
+      "gpu": false
+    },
+    "t3a.medium": {
+      "price_per_hour": 0.0432,
+      "weight": 0.0158,
+      "gpu": false
+    },
+    "m4.10xlarge": {
+      "price_per_hour": 2.0,
+      "weight": 0.01565,
+      "gpu": false
+    },
+    "t3a.small": {
+      "price_per_hour": 0.0216,
+      "weight": 0.0148,
+      "gpu": false
+    },
+    "t3.xlarge": {
+      "price_per_hour": 0.1664,
+      "weight": 0.0121,
+      "gpu": false
+    },
+    "t2.small": {
+      "price_per_hour": 0.023,
+      "weight": 0.01186,
+      "gpu": false
+    },
+    "g3.8xlarge": {
+      "price_per_hour": 2.28,
+      "weight": 0.01181,
+      "gpu": true
+    },
+    "c7i.16xlarge": {
+      "price_per_hour": 2.856,
+      "weight": 0.01032,
+      "gpu": false
+    },
+    "t2.2xlarge": {
+      "price_per_hour": 0.3968,
+      "weight": 0.00717,
+      "gpu": false
+    },
+    "c5.metal": {
+      "price_per_hour": 4.656,
+      "weight": 0.00704,
+      "gpu": false
+    },
+    "t2.large": {
+      "price_per_hour": 0.0928,
+      "weight": 0.00672,
+      "gpu": false
+    },
+    "r5.xlarge": {
+      "price_per_hour": 0.252,
+      "weight": 0.00583,
+      "gpu": false
+    },
+    "r5a.large": {
+      "price_per_hour": 0.137,
+      "weight": 0.00567,
+      "gpu": false
+    },
+    "m6i.xlarge": {
+      "price_per_hour": 0.192,
+      "weight": 0.00538,
+      "gpu": false
+    },
+    "m5a.xlarge": {
+      "price_per_hour": 0.208,
+      "weight": 0.00492,
+      "gpu": false
+    },
+    "g5.12xlarge": {
+      "price_per_hour": 5.672,
+      "weight": 0.00487,
+      "gpu": true
+    }
+  },
+  "regions": {
+    "us-west-2": 0.4323,
+    "us-east-1": 0.3135,
+    "us-east-2": 0.0512,
+    "eu-central-1": 0.0459,
+    "ap-northeast-1": 0.0286,
+    "ap-south-1": 0.0269
+  },
+  "tag_keys": [
+    " org",
+    "AMLResourceType",
+    "AnirbanResourceLevelTag",
+    "Category",
+    "ClancyTag",
+    "ComputeType",
+    "Cost department",
+    "CostAllocationTest",
+    "CostCenter",
+    "Department",
+    "ENV",
+    "EmittingService",
+    "Environment",
+    "FOCUS-Test",
+    "Owner",
+    "Project",
+    "Project ",
+    "ProjectOwner",
+    "RI",
+    "SapMonId",
+    "SapMonMsiClientId",
+    "StorSimpleMigration",
+    "Storage",
+    "aks-managed-cluster-name",
+    "aks-managed-cluster-rg",
+    "aks-managed-consolidated-additional-properties",
+    "aks-managed-createOperationID",
+    "aks-managed-creationSource",
+    "aks-managed-kubeletIdentityClientID",
+    "aks-managed-operationID",
+    "aks-managed-orchestrator",
+    "aks-managed-poolName",
+    "aks-managed-resourceNameSuffix",
+    "aks-managed-ssh-access",
+    "aks-managed-type",
+    "allresources",
+    "application",
+    "business_unit",
+    "ccm",
+    "cm-resource-parent",
+    "costanalysis-parent",
+    "created-by",
+    "databricks-environment",
+    "date",
+    "env",
+    "environment",
+    "fleet-skip-deny-assignments",
+    "ftk-tool",
+    "ftk-version",
+    "hidden-DevTestLabs-LabUId",
+    "hidden-DevTestLabs-LogicalResourceUId",
+    "hidden-managedby",
+    "hiden-managedby",
+    "ingress-for-aks-cluster-id",
+    "k8s-azure-cluster-name",
+    "k8s-azure-created-by",
+    "k8s-azure-service",
+    "kubernetes-cluster-name",
+    "kubernetes.io-created-for-pv-name",
+    "kubernetes.io-created-for-pvc-name",
+    "kubernetes.io-created-for-pvc-namespace",
+    "main-resources",
+    "managed-by-k8s-ingress",
+    "marTag",
+    "mcm",
+    "misty-tower-test-tag",
+    "ms-resource-parent",
+    "ms-resource-usage",
+    "ms:Department",
+    "not-adf",
+    "not-identities",
+    "not-kv",
+    "not-scripts",
+    "only-storage",
+    "orchestrator",
+    "org",
+    "poolName",
+    "project",
+    "service",
+    "test",
+    "type",
+    "vmType"
+  ],
+  "environment_mix": {
+    "dev": 0.6402,
+    "prod": 0.3598
+  },
+  "untagged_share_rows": 0.3134,
+  "untagged_share_cost": 0.0576,
+  "aws_service_category_mix": {
+    "Analytics": 0.0,
+    "Business Applications": 0.0001,
+    "Compute": 0.6079,
+    "Databases": 0.0833,
+    "Developer Tools": 0.0,
+    "Identity": 0.0009,
+    "Integration": 0.0003,
+    "Management and Governance": 0.0473,
+    "Migration": 0.0004,
+    "Networking": 0.0543,
+    "Other": 0.0726,
+    "Security": 0.0013,
+    "Storage": 0.1316,
+    "Web": 0.0
+  },
+  "storage_prices": {
+    "ebs_gp2_gb_month": 0.1,
+    "ebs_gp3_gb_month": null,
+    "snapshot_gb_month": 0.05,
+    "data_transfer_out_gb": 0.09
+  }
+}

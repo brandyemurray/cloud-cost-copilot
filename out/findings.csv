@@ -1,0 +1,323 @@
+FindingId,Rule,ResourceId,BusinessUnit,Environment,MonthlySavings,Evidence,Action
+W05-i-00000d,W05,i-00000d,corporate-it,dev,892.41,dev c5.12xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000047,W05,i-000047,lift-tickets,dev,42.43,dev c5.large ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-000059,W02,i-000059,,,115.68,"c5.2xlarge: 30-day p95 CPU 22%, memory 29%",Downsize one size in the same family
+W05-i-000061,W05,i-000061,lift-tickets,dev,18.2,dev t3.medium ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00006d,W05,i-00006d,lodging,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000079,W05,i-000079,data-platform,dev,892.41,dev c5.12xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-00007f,W02,i-00007f,data-platform,prod,14.15,"t3.medium: 30-day p95 CPU 21%, memory 29%",Downsize one size in the same family
+W05-i-0000a5,W05,i-0000a5,web-mobile,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0000b5,W05,i-0000b5,web-mobile,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0000e5,W05,i-0000e5,lift-tickets,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000103,W05,i-000103,corporate-it,dev,657.94,dev c5d.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000119,W05,i-000119,lift-tickets,staging,892.41,staging c5.12xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00011b,W05,i-00011b,corporate-it,dev,42.0,dev m5.large ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-00015b,W02,i-00015b,web-mobile,dev,73.27,"c5.2xlarge: 30-day p95 CPU 19%, memory 28%",Downsize one size in the same family
+W05-i-00015b,W05,i-00015b,web-mobile,dev,94.21,dev c5.2xlarge ran 24 h/day for 19 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000165,W05,i-000165,payments,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000167,W05,i-000167,rentals,staging,297.47,staging c5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000181,W05,i-000181,web-mobile,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-0001a5,W06,i-0001a5,,,0.95,t2.small $0.023/h -> t3a.small $0.0216/h,Move to t3a.small
+W05-i-0001ab,W05,i-0001ab,web-mobile,staging,17.59,staging t3.medium ran 24 h/day for 29 days,Schedule off nights and weekends (12h x 5d)
+W02-i-0001bf,W02,i-0001bf,payments,dev,15.79,"t2.medium: 30-day p95 CPU 22%, memory 29%",Downsize one size in the same family
+W05-i-0001bf,W05,i-0001bf,payments,dev,20.3,dev t2.medium ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-0001bf,W06,i-0001bf,payments,dev,3.27,t2.medium $0.0464/h -> t3.medium $0.0416/h,Move to t3.medium
+W06-i-0001df,W06,i-0001df,rentals,prod,0.95,t2.small $0.023/h -> t3a.small $0.0216/h,Move to t3a.small
+W06-i-0001e3,W06,i-0001e3,payments,prod,0.95,t2.small $0.023/h -> t3a.small $0.0216/h,Move to t3a.small
+W05-i-0001f7,W05,i-0001f7,web-mobile,dev,5.07,dev t2.micro ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-000203,W02,i-000203,data-platform,dev,680.49,"m4.10xlarge: 30-day p95 CPU 20%, memory 29%",Downsize one size in the same family
+W05-i-000203,W05,i-000203,data-platform,dev,874.92,dev m4.10xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00022b,W05,i-00022b,corporate-it,dev,5.07,dev t2.micro ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00022d,W05,i-00022d,lodging,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-000233,W02,i-000233,corporate-it,prod,33.0,"c5.large: 30-day p95 CPU 21%, memory 26%",Downsize one size in the same family
+W01-i-000277,W01,i-000277,web-mobile,prod,31.57,t2.medium: max daily p95 CPU 4.0% over 14 days; $32/month,Stop after owner confirms; snapshot first
+W05-i-00028f,W05,i-00028f,web-mobile,dev,892.41,dev c5.12xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00029f,W05,i-00029f,payments,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0002b5,W05,i-0002b5,payments,staging,5.07,staging t2.micro ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-0002bf,W06,i-0002bf,data-platform,dev,3.27,t2.medium $0.0464/h -> t3.medium $0.0416/h,Move to t3.medium
+W01-i-0002e5,W01,i-0002e5,,,28.31,t3.medium: max daily p95 CPU 3.7% over 14 days; $28/month,Stop after owner confirms; snapshot first
+W05-i-0002fb,W05,i-0002fb,data-platform,dev,18.2,dev t3.medium ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000311,W05,i-000311,rentals,staging,862.72,staging c5.12xlarge ran 24 h/day for 29 days,Schedule off nights and weekends (12h x 5d)
+W02-i-000315,W02,i-000315,lift-tickets,dev,33.0,"c5.large: 30-day p95 CPU 21%, memory 26%",Downsize one size in the same family
+W05-i-000315,W05,i-000315,lift-tickets,dev,42.43,dev c5.large ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00031b,W05,i-00031b,rentals,staging,5.07,staging t2.micro ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-00035b,W02,i-00035b,,,115.68,"c5.2xlarge: 30-day p95 CPU 21%, memory 28%",Downsize one size in the same family
+W05-i-000365,W05,i-000365,corporate-it,dev,176.73,dev m5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-000367,W01,i-000367,lodging,dev,130.65,m5.xlarge: max daily p95 CPU 3.6% over 14 days; $131/month,Stop after owner confirms; snapshot first
+W05-i-000369,W05,i-000369,data-platform,dev,5.07,dev t2.micro ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-00037d,W01,i-00037d,lodging,dev,66.01,c5.large: max daily p95 CPU 3.7% over 14 days; $66/month,Stop after owner confirms; snapshot first
+W05-i-00039b,W05,i-00039b,payments,dev,874.92,dev m4.10xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0003a5,W05,i-0003a5,web-mobile,dev,20.3,dev t2.medium ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-0003a5,W06,i-0003a5,web-mobile,dev,3.27,t2.medium $0.0464/h -> t3.medium $0.0416/h,Move to t3.medium
+W02-i-0003b9,W02,i-0003b9,data-platform,dev,115.68,"c5.2xlarge: 30-day p95 CPU 20%, memory 28%",Downsize one size in the same family
+W05-i-0003b9,W05,i-0003b9,data-platform,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0003bf,W05,i-0003bf,corporate-it,dev,892.41,dev c5.12xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-0003cd,W02,i-0003cd,rentals,dev,115.68,"c5.2xlarge: 30-day p95 CPU 21%, memory 29%",Downsize one size in the same family
+W05-i-0003cd,W05,i-0003cd,rentals,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-0003cf,W06,i-0003cf,payments,prod,6.53,t2.large $0.0928/h -> t3.large $0.0832/h,Move to t3.large
+W05-i-0003df,W05,i-0003df,lodging,dev,892.41,dev c5.12xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0003e9,W05,i-0003e9,lodging,dev,9.45,dev t3a.small ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-0003ef,W06,i-0003ef,corporate-it,prod,3.27,t2.medium $0.0464/h -> t3.medium $0.0416/h,Move to t3.medium
+W05-i-000405,W05,i-000405,rentals,dev,83.99,dev m5.xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-00040b,W02,i-00040b,data-platform,staging,115.68,"c5.2xlarge: 30-day p95 CPU 21%, memory 29%",Downsize one size in the same family
+W05-i-00040b,W05,i-00040b,data-platform,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00041b,W05,i-00041b,payments,staging,297.47,staging c5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000423,W05,i-000423,payments,dev,874.92,dev m4.10xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000429,W05,i-000429,corporate-it,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000435,W05,i-000435,data-platform,dev,504.51,dev c5d.4xlarge ran 24 h/day for 23 days,Schedule off nights and weekends (12h x 5d)
+W02-i-000439,W02,i-000439,,,32.66,"m5.large: 30-day p95 CPU 22%, memory 28%",Downsize one size in the same family
+W05-i-00043b,W05,i-00043b,web-mobile,staging,892.41,staging c5.12xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-00043d,W02,i-00043d,lift-tickets,prod,694.1,"c5.12xlarge: 30-day p95 CPU 22%, memory 28%",Downsize one size in the same family
+W05-i-000445,W05,i-000445,payments,dev,40.6,dev t2.large ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-000445,W06,i-000445,payments,dev,6.53,t2.large $0.0928/h -> t3.large $0.0832/h,Move to t3.large
+W05-i-00044f,W05,i-00044f,corporate-it,dev,42.43,dev c5.large ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00045b,W05,i-00045b,rentals,dev,176.73,dev m5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-000469,W02,i-000469,rentals,prod,28.31,"t3.large: 30-day p95 CPU 22%, memory 29%",Downsize one size in the same family
+W05-i-000477,W05,i-000477,rentals,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-00047d,W01,i-00047d,data-platform,dev,15.65,t2.small: max daily p95 CPU 4.0% over 14 days; $16/month,Stop after owner confirms; snapshot first
+W05-i-00047f,W05,i-00047f,payments,dev,20.3,dev t2.medium ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-00047f,W06,i-00047f,payments,dev,3.27,t2.medium $0.0464/h -> t3.medium $0.0416/h,Move to t3.medium
+W06-i-000489,W06,i-000489,,,2.07,t2.medium $0.0464/h -> t3.medium $0.0416/h,Move to t3.medium
+W05-i-00048b,W05,i-00048b,lodging,dev,83.99,dev m5.xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-0004a1,W01,i-0004a1,,,65.33,m5.large: max daily p95 CPU 3.3% over 14 days; $65/month,Stop after owner confirms; snapshot first
+W05-i-0004a3,W05,i-0004a3,web-mobile,staging,42.0,staging m5.large ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0004a5,W05,i-0004a5,payments,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0004ab,W05,i-0004ab,web-mobile,dev,83.99,dev m6i.xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-0004b3,W02,i-0004b3,,,65.33,"m5.xlarge: 30-day p95 CPU 21%, memory 28%",Downsize one size in the same family
+W06-i-0004b5,W06,i-0004b5,web-mobile,prod,3.27,t2.medium $0.0464/h -> t3.medium $0.0416/h,Move to t3.medium
+W02-i-0004b9,W02,i-0004b9,payments,prod,115.68,"c5.2xlarge: 30-day p95 CPU 21%, memory 28%",Downsize one size in the same family
+W05-i-0004bb,W05,i-0004bb,lift-tickets,staging,892.41,staging c5.12xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0004bd,W05,i-0004bd,lodging,staging,9.45,staging t3a.small ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-0004bf,W02,i-0004bf,lift-tickets,staging,137.46,"m5.2xlarge: 30-day p95 CPU 21%, memory 29%",Downsize one size in the same family
+W05-i-0004bf,W05,i-0004bf,lift-tickets,staging,176.73,staging m5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0004c9,W05,i-0004c9,rentals,staging,297.47,staging c5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-0004cd,W01,i-0004cd,,,93.23,r5a.large: max daily p95 CPU 3.9% over 14 days; $93/month,Stop after owner confirms; snapshot first
+W05-i-0004d5,W05,i-0004d5,rentals,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0004d7,W05,i-0004d7,web-mobile,dev,18.2,dev t3.medium ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0004db,W05,i-0004db,payments,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0004e9,W05,i-0004e9,web-mobile,dev,297.47,dev c5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-0004ed,W01,i-0004ed,,,462.73,c5.4xlarge: max daily p95 CPU 3.4% over 14 days; $463/month,Stop after owner confirms; snapshot first
+W05-i-0004f1,W05,i-0004f1,lodging,dev,20.3,dev t2.medium ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-0004f1,W06,i-0004f1,lodging,dev,3.27,t2.medium $0.0464/h -> t3.medium $0.0416/h,Move to t3.medium
+W02-i-0004f3,W02,i-0004f3,corporate-it,staging,32.66,"m5.large: 30-day p95 CPU 21%, memory 29%",Downsize one size in the same family
+W02-i-0004f7,W02,i-0004f7,payments,prod,33.0,"c5.large: 30-day p95 CPU 20%, memory 29%",Downsize one size in the same family
+W02-i-0004fd,W02,i-0004fd,,,91.65,"m5.2xlarge: 30-day p95 CPU 21%, memory 27%",Downsize one size in the same family
+W05-i-000507,W05,i-000507,lodging,dev,5.25,dev t3.micro ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00050f,W05,i-00050f,payments,staging,18.2,staging t3.medium ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000521,W05,i-000521,payments,dev,874.92,dev m4.10xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000523,W05,i-000523,rentals,dev,83.99,dev m5.xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W06-i-000537,W06,i-000537,,,3.27,t2.medium $0.0464/h -> t3.medium $0.0416/h,Move to t3.medium
+W05-i-000539,W05,i-000539,data-platform,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00054b,W05,i-00054b,corporate-it,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00054d,W05,i-00054d,web-mobile,dev,176.73,dev m5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00054f,W05,i-00054f,payments,dev,176.73,dev m5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000557,W05,i-000557,rentals,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-00055f,W01,i-00055f,data-platform,dev,274.92,m5.2xlarge: max daily p95 CPU 3.9% over 14 days; $275/month,Stop after owner confirms; snapshot first
+W05-i-000563,W05,i-000563,corporate-it,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000565,W05,i-000565,lodging,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000569,W05,i-000569,lodging,dev,42.43,dev c5.large ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00056f,W05,i-00056f,web-mobile,dev,892.41,dev c5.12xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000571,W05,i-000571,web-mobile,staging,83.99,staging m5.xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-000575,W02,i-000575,payments,prod,137.46,"m5.2xlarge: 30-day p95 CPU 21%, memory 28%",Downsize one size in the same family
+W02-i-000579,W02,i-000579,,,3.95,"t2.micro: 30-day p95 CPU 21%, memory 29%",Downsize one size in the same family
+W02-i-00057f,W02,i-00057f,rentals,prod,56.62,"t3.xlarge: 30-day p95 CPU 21%, memory 28%",Downsize one size in the same family
+W02-i-00058b,W02,i-00058b,lift-tickets,dev,115.68,"c5.2xlarge: 30-day p95 CPU 20%, memory 29%",Downsize one size in the same family
+W05-i-00058b,W05,i-00058b,lift-tickets,dev,148.74,dev c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00059f,W05,i-00059f,lift-tickets,staging,83.99,staging m5.xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0005a3,W05,i-0005a3,lodging,staging,5.25,staging t3.micro ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0005a7,W05,i-0005a7,web-mobile,staging,148.74,staging c5.2xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-0005a9,W05,i-0005a9,web-mobile,staging,5.07,staging t2.micro ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W02-i-0005af,W02,i-0005af,data-platform,prod,578.5,"c5.12xlarge: 30-day p95 CPU 22%, memory 28%",Downsize one size in the same family
+W05-i-00064b,W05,i-00064b,ml-personalization,dev,498.7,dev g3.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-00064e,W01,i-00064e,ml-personalization,prod,1105.12,"g5.4xlarge: max daily p95 CPU 3.0% over 14 days; $1,105/month",Stop after owner confirms; snapshot first
+W05-i-00064f,W05,i-00064f,ml-personalization,dev,710.43,dev g5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000653,W05,i-000653,ml-personalization,dev,710.43,dev g5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000657,W05,i-000657,ml-personalization,dev,710.43,dev g5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00065b,W05,i-00065b,ml-personalization,dev,710.43,dev g5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-00065c,W01,i-00065c,ml-personalization,prod,1105.12,"g5.4xlarge: max daily p95 CPU 2.5% over 14 days; $1,105/month",Stop after owner confirms; snapshot first
+W05-i-00065f,W05,i-00065f,ml-personalization,dev,498.7,dev g3.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000663,W05,i-000663,ml-personalization,dev,710.43,dev g5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W01-i-000664,W01,i-000664,ml-personalization,prod,1105.12,"g5.4xlarge: max daily p95 CPU 3.0% over 14 days; $1,105/month",Stop after owner confirms; snapshot first
+W05-i-000667,W05,i-000667,ml-personalization,dev,710.43,dev g5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00066b,W05,i-00066b,ml-personalization,dev,498.7,dev g3.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-00066f,W05,i-00066f,ml-personalization,dev,710.43,dev g5.4xlarge ran 24 h/day for 30 days,Schedule off nights and weekends (12h x 5d)
+W05-i-000673,W05,i-000673,ml-personalization,dev,473.72,dev g5.4xlarge ran 24 h/day for 20 days,Schedule off nights and weekends (12h x 5d)
+W03-vol-000004,W03,vol-000004,,,50.0,"500 GB gp2, detached since 2025-03-05","Snapshot, then delete"
+W03-vol-000012,W03,vol-000012,payments,prod,10.0,"100 GB gp2, detached since 2025-04-02","Snapshot, then delete"
+W03-vol-000020,W03,vol-000020,,,20.0,"200 GB gp2, detached since 2025-10-09","Snapshot, then delete"
+W03-vol-00003a,W03,vol-00003a,lift-tickets,prod,20.0,"200 GB gp2, detached since 2025-08-29","Snapshot, then delete"
+W03-vol-000056,W03,vol-000056,,,3.0,"30 GB gp2, detached since 2026-05-27","Snapshot, then delete"
+W03-vol-000076,W03,vol-000076,,,5.0,"50 GB gp2, detached since 2026-10-02","Snapshot, then delete"
+W03-vol-000084,W03,vol-000084,payments,prod,5.0,"50 GB gp2, detached since 2025-01-01","Snapshot, then delete"
+W03-vol-000098,W03,vol-000098,web-mobile,prod,20.0,"200 GB gp2, detached since 2026-03-13","Snapshot, then delete"
+W03-vol-00009c,W03,vol-00009c,corporate-it,prod,3.0,"30 GB gp2, detached since 2025-07-20","Snapshot, then delete"
+W03-vol-0000ba,W03,vol-0000ba,,,5.0,"50 GB gp2, detached since 2025-09-23","Snapshot, then delete"
+W03-vol-0000c6,W03,vol-0000c6,payments,staging,3.0,"30 GB gp2, detached since 2025-06-30","Snapshot, then delete"
+W03-vol-0000dc,W03,vol-0000dc,,,10.0,"100 GB gp2, detached since 2025-03-14","Snapshot, then delete"
+W03-vol-0000e4,W03,vol-0000e4,rentals,prod,3.0,"30 GB gp2, detached since 2025-10-16","Snapshot, then delete"
+W03-vol-0000ee,W03,vol-0000ee,lift-tickets,dev,50.0,"500 GB gp2, detached since 2024-12-21","Snapshot, then delete"
+W03-vol-000102,W03,vol-000102,,,10.0,"100 GB gp2, detached since 2025-08-22","Snapshot, then delete"
+W03-vol-000114,W03,vol-000114,,,100.0,"1000 GB gp2, detached since 2024-12-25","Snapshot, then delete"
+W03-vol-000118,W03,vol-000118,payments,prod,3.0,"30 GB gp2, detached since 2025-01-30","Snapshot, then delete"
+W03-vol-000132,W03,vol-000132,lift-tickets,dev,5.0,"50 GB gp2, detached since 2025-01-07","Snapshot, then delete"
+W03-vol-000138,W03,vol-000138,rentals,prod,3.0,"30 GB gp2, detached since 2026-02-19","Snapshot, then delete"
+W03-vol-00013c,W03,vol-00013c,corporate-it,prod,3.0,"30 GB gp2, detached since 2025-03-01","Snapshot, then delete"
+W03-vol-000142,W03,vol-000142,web-mobile,prod,3.0,"30 GB gp2, detached since 2025-04-27","Snapshot, then delete"
+W03-vol-000152,W03,vol-000152,data-platform,staging,100.0,"1000 GB gp2, detached since 2025-03-22","Snapshot, then delete"
+W03-vol-00015a,W03,vol-00015a,corporate-it,prod,5.0,"50 GB gp2, detached since 2025-01-13","Snapshot, then delete"
+W03-vol-00016a,W03,vol-00016a,data-platform,prod,5.0,"50 GB gp2, detached since 2025-09-04","Snapshot, then delete"
+W03-vol-000192,W03,vol-000192,payments,dev,5.0,"50 GB gp2, detached since 2025-01-15","Snapshot, then delete"
+W03-vol-0001ac,W03,vol-0001ac,web-mobile,staging,5.0,"50 GB gp2, detached since 2026-11-29","Snapshot, then delete"
+W03-vol-0001b4,W03,vol-0001b4,,,3.0,"30 GB gp2, detached since 2025-04-02","Snapshot, then delete"
+W03-vol-0001b6,W03,vol-0001b6,lift-tickets,prod,5.0,"50 GB gp2, detached since 2025-03-10","Snapshot, then delete"
+W03-vol-0001be,W03,vol-0001be,,,3.0,"30 GB gp2, detached since 2025-06-09","Snapshot, then delete"
+W03-vol-0001d2,W03,vol-0001d2,data-platform,dev,20.0,"200 GB gp2, detached since 2026-06-09","Snapshot, then delete"
+W03-vol-0001fc,W03,vol-0001fc,lodging,prod,10.0,"100 GB gp2, detached since 2025-04-12","Snapshot, then delete"
+W03-vol-000202,W03,vol-000202,lodging,prod,5.0,"50 GB gp2, detached since 2025-10-27","Snapshot, then delete"
+W03-vol-000218,W03,vol-000218,,,50.0,"500 GB gp2, detached since 2025-10-25","Snapshot, then delete"
+W03-vol-00021a,W03,vol-00021a,corporate-it,staging,5.0,"50 GB gp2, detached since 2026-07-31","Snapshot, then delete"
+W03-vol-000248,W03,vol-000248,lift-tickets,dev,3.0,"30 GB gp2, detached since 2026-04-10","Snapshot, then delete"
+W03-vol-00025c,W03,vol-00025c,,,20.0,"200 GB gp2, detached since 2025-03-02","Snapshot, then delete"
+W03-vol-00026a,W03,vol-00026a,lift-tickets,prod,5.0,"50 GB gp2, detached since 2026-05-15","Snapshot, then delete"
+W03-vol-00027e,W03,vol-00027e,data-platform,staging,100.0,"1000 GB gp2, detached since 2026-01-26","Snapshot, then delete"
+W03-vol-000284,W03,vol-000284,,,3.0,"30 GB gp2, detached since 2025-04-01","Snapshot, then delete"
+W03-vol-000294,W03,vol-000294,,,10.0,"100 GB gp2, detached since 2025-09-10","Snapshot, then delete"
+W03-vol-0002b2,W03,vol-0002b2,,,5.0,"50 GB gp2, detached since 2026-04-22","Snapshot, then delete"
+W03-vol-0002c2,W03,vol-0002c2,data-platform,dev,20.0,"200 GB gp2, detached since 2026-04-03","Snapshot, then delete"
+W03-vol-0002c4,W03,vol-0002c4,web-mobile,staging,20.0,"200 GB gp2, detached since 2026-10-22","Snapshot, then delete"
+W03-vol-0002da,W03,vol-0002da,web-mobile,staging,10.0,"100 GB gp2, detached since 2025-11-27","Snapshot, then delete"
+W03-vol-0002e2,W03,vol-0002e2,lodging,prod,20.0,"200 GB gp2, detached since 2026-05-05","Snapshot, then delete"
+W03-vol-0002f0,W03,vol-0002f0,corporate-it,dev,20.0,"200 GB gp2, detached since 2025-11-13","Snapshot, then delete"
+W03-vol-000314,W03,vol-000314,rentals,prod,3.0,"30 GB gp2, detached since 2025-07-17","Snapshot, then delete"
+W03-vol-000320,W03,vol-000320,rentals,prod,5.0,"50 GB gp2, detached since 2026-09-25","Snapshot, then delete"
+W03-vol-000322,W03,vol-000322,payments,staging,10.0,"100 GB gp2, detached since 2025-06-22","Snapshot, then delete"
+W03-vol-000330,W03,vol-000330,web-mobile,dev,50.0,"500 GB gp2, detached since 2025-08-13","Snapshot, then delete"
+W03-vol-000332,W03,vol-000332,rentals,prod,50.0,"500 GB gp2, detached since 2026-02-12","Snapshot, then delete"
+W03-vol-00033a,W03,vol-00033a,lift-tickets,dev,50.0,"500 GB gp2, detached since 2025-09-08","Snapshot, then delete"
+W03-vol-000348,W03,vol-000348,data-platform,dev,5.0,"50 GB gp2, detached since 2025-12-18","Snapshot, then delete"
+W03-vol-000396,W03,vol-000396,rentals,prod,10.0,"100 GB gp2, detached since 2025-09-27","Snapshot, then delete"
+W03-vol-0003a4,W03,vol-0003a4,rentals,dev,100.0,"1000 GB gp2, detached since 2025-10-14","Snapshot, then delete"
+W03-vol-0003ac,W03,vol-0003ac,,,10.0,"100 GB gp2, detached since 2026-03-25","Snapshot, then delete"
+W03-vol-0003b2,W03,vol-0003b2,corporate-it,staging,3.0,"30 GB gp2, detached since 2025-12-16","Snapshot, then delete"
+W03-vol-0003b6,W03,vol-0003b6,corporate-it,dev,3.0,"30 GB gp2, detached since 2026-03-17","Snapshot, then delete"
+W03-vol-0003c4,W03,vol-0003c4,,,10.0,"100 GB gp2, detached since 2026-01-14","Snapshot, then delete"
+W03-vol-0003c6,W03,vol-0003c6,,,5.0,"50 GB gp2, detached since 2026-05-03","Snapshot, then delete"
+W03-vol-0003d2,W03,vol-0003d2,,,5.0,"50 GB gp2, detached since 2026-02-05","Snapshot, then delete"
+W03-vol-0003f2,W03,vol-0003f2,rentals,prod,10.0,"100 GB gp2, detached since 2026-05-24","Snapshot, then delete"
+W03-vol-000430,W03,vol-000430,lift-tickets,prod,20.0,"200 GB gp2, detached since 2026-08-05","Snapshot, then delete"
+W03-vol-000436,W03,vol-000436,data-platform,dev,10.0,"100 GB gp2, detached since 2026-11-23","Snapshot, then delete"
+W03-vol-000442,W03,vol-000442,,,10.0,"100 GB gp2, detached since 2026-06-21","Snapshot, then delete"
+W03-vol-00045e,W03,vol-00045e,rentals,prod,3.0,"30 GB gp2, detached since 2026-07-28","Snapshot, then delete"
+W03-vol-000460,W03,vol-000460,,,20.0,"200 GB gp2, detached since 2026-06-08","Snapshot, then delete"
+W03-vol-000466,W03,vol-000466,,,5.0,"50 GB gp2, detached since 2026-09-05","Snapshot, then delete"
+W03-vol-000476,W03,vol-000476,rentals,dev,20.0,"200 GB gp2, detached since 2026-07-19","Snapshot, then delete"
+W03-vol-000482,W03,vol-000482,corporate-it,dev,5.0,"50 GB gp2, detached since 2026-09-06","Snapshot, then delete"
+W03-vol-000552,W03,vol-000552,lift-tickets,staging,5.0,"50 GB gp2, detached since 2026-10-25","Snapshot, then delete"
+W04-snap-000676,W04,snap-000676,rentals,prod,39.09,"782 GB, 728 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000678,W04,snap-000678,ml-personalization,prod,22.14,"443 GB, 723 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00067a,W04,snap-00067a,corporate-it,prod,2.07,"41 GB, 713 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00067c,W04,snap-00067c,lift-tickets,prod,35.67,"713 GB, 711 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00067d,W04,snap-00067d,web-mobile,prod,23.35,"467 GB, 709 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00067f,W04,snap-00067f,lift-tickets,prod,27.91,"558 GB, 705 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000684,W04,snap-000684,data-platform,prod,5.25,"105 GB, 699 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000685,W04,snap-000685,ml-personalization,prod,19.34,"387 GB, 695 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000688,W04,snap-000688,payments,prod,23.07,"461 GB, 685 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000689,W04,snap-000689,lodging,prod,3.73,"75 GB, 684 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00068b,W04,snap-00068b,ml-personalization,prod,23.88,"478 GB, 681 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00068c,W04,snap-00068c,lift-tickets,prod,25.52,"510 GB, 677 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00068d,W04,snap-00068d,data-platform,prod,7.55,"151 GB, 670 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000690,W04,snap-000690,payments,prod,30.67,"613 GB, 661 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000691,W04,snap-000691,lift-tickets,prod,4.16,"83 GB, 658 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000694,W04,snap-000694,,,21.21,"424 GB, 654 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000696,W04,snap-000696,ml-personalization,prod,25.12,"502 GB, 651 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000699,W04,snap-000699,web-mobile,prod,22.97,"459 GB, 641 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00069a,W04,snap-00069a,,,4.25,"85 GB, 639 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00069c,W04,snap-00069c,data-platform,prod,33.56,"671 GB, 635 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00069d,W04,snap-00069d,lodging,prod,17.78,"356 GB, 633 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006a4,W04,snap-0006a4,payments,prod,23.18,"464 GB, 620 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006a5,W04,snap-0006a5,rentals,prod,37.97,"759 GB, 619 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006a6,W04,snap-0006a6,rentals,prod,22.59,"452 GB, 616 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006a8,W04,snap-0006a8,payments,prod,8.41,"168 GB, 616 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006a9,W04,snap-0006a9,,,24.26,"485 GB, 615 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006aa,W04,snap-0006aa,rentals,prod,29.16,"583 GB, 613 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006ab,W04,snap-0006ab,,,26.58,"532 GB, 605 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006ac,W04,snap-0006ac,,,20.9,"418 GB, 602 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006b0,W04,snap-0006b0,data-platform,prod,34.54,"691 GB, 591 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006b3,W04,snap-0006b3,ml-personalization,prod,10.68,"214 GB, 585 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006b4,W04,snap-0006b4,,,17.6,"352 GB, 584 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006b5,W04,snap-0006b5,,,1.22,"24 GB, 584 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006b6,W04,snap-0006b6,lodging,prod,3.15,"63 GB, 577 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006b8,W04,snap-0006b8,rentals,prod,12.79,"256 GB, 576 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006b9,W04,snap-0006b9,lift-tickets,prod,16.68,"334 GB, 575 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006bb,W04,snap-0006bb,lift-tickets,prod,34.71,"694 GB, 569 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006bf,W04,snap-0006bf,lodging,prod,18.34,"367 GB, 567 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006c3,W04,snap-0006c3,data-platform,prod,4.15,"83 GB, 563 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006c4,W04,snap-0006c4,,,6.12,"122 GB, 557 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006c9,W04,snap-0006c9,,,4.97,"99 GB, 548 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006cb,W04,snap-0006cb,rentals,prod,19.73,"395 GB, 543 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006cf,W04,snap-0006cf,lift-tickets,prod,21.02,"420 GB, 538 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006d0,W04,snap-0006d0,,,15.1,"302 GB, 538 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006d1,W04,snap-0006d1,lodging,prod,1.68,"34 GB, 533 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006d4,W04,snap-0006d4,,,24.52,"490 GB, 522 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006d5,W04,snap-0006d5,lodging,prod,21.46,"429 GB, 519 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006da,W04,snap-0006da,ml-personalization,prod,37.88,"758 GB, 514 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006dd,W04,snap-0006dd,lift-tickets,prod,2.39,"48 GB, 508 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006de,W04,snap-0006de,web-mobile,prod,27.95,"559 GB, 507 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006df,W04,snap-0006df,web-mobile,prod,5.07,"101 GB, 504 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006e2,W04,snap-0006e2,payments,prod,20.72,"414 GB, 499 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006e6,W04,snap-0006e6,ml-personalization,prod,2.48,"50 GB, 492 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006e9,W04,snap-0006e9,data-platform,prod,34.35,"687 GB, 484 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006ea,W04,snap-0006ea,lodging,prod,34.99,"700 GB, 481 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006eb,W04,snap-0006eb,,,25.0,"500 GB, 479 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006f2,W04,snap-0006f2,lift-tickets,prod,14.23,"285 GB, 464 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006f4,W04,snap-0006f4,ml-personalization,prod,14.43,"289 GB, 457 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006f7,W04,snap-0006f7,rentals,prod,36.46,"729 GB, 451 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006f9,W04,snap-0006f9,rentals,prod,12.14,"243 GB, 444 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006fd,W04,snap-0006fd,payments,prod,13.07,"261 GB, 430 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-0006fe,W04,snap-0006fe,ml-personalization,prod,6.4,"128 GB, 428 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000702,W04,snap-000702,,,10.89,"218 GB, 422 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000703,W04,snap-000703,lodging,prod,3.94,"79 GB, 418 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000705,W04,snap-000705,ml-personalization,prod,4.57,"91 GB, 415 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000706,W04,snap-000706,corporate-it,prod,17.11,"342 GB, 415 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000707,W04,snap-000707,,,2.34,"47 GB, 412 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000708,W04,snap-000708,,,23.82,"476 GB, 410 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000711,W04,snap-000711,lodging,prod,11.1,"222 GB, 392 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000712,W04,snap-000712,,,13.75,"275 GB, 387 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000713,W04,snap-000713,data-platform,prod,7.84,"157 GB, 387 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000714,W04,snap-000714,,,31.83,"637 GB, 382 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000717,W04,snap-000717,lift-tickets,prod,26.22,"524 GB, 372 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000718,W04,snap-000718,web-mobile,prod,7.01,"140 GB, 362 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00071a,W04,snap-00071a,ml-personalization,prod,35.6,"712 GB, 359 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00071d,W04,snap-00071d,rentals,prod,23.64,"473 GB, 356 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000720,W04,snap-000720,payments,prod,18.02,"360 GB, 350 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000721,W04,snap-000721,,,1.45,"29 GB, 348 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000726,W04,snap-000726,lift-tickets,prod,31.56,"631 GB, 341 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000727,W04,snap-000727,,,19.68,"394 GB, 340 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000728,W04,snap-000728,,,8.57,"171 GB, 333 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00072d,W04,snap-00072d,,,39.08,"782 GB, 325 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00072f,W04,snap-00072f,,,25.27,"505 GB, 318 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000733,W04,snap-000733,lodging,prod,28.65,"573 GB, 311 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000736,W04,snap-000736,lodging,prod,15.96,"319 GB, 309 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000739,W04,snap-000739,corporate-it,prod,37.64,"753 GB, 293 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00073e,W04,snap-00073e,,,8.47,"169 GB, 286 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000740,W04,snap-000740,web-mobile,prod,9.98,"200 GB, 282 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000742,W04,snap-000742,lift-tickets,prod,30.93,"619 GB, 279 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000743,W04,snap-000743,ml-personalization,prod,26.09,"522 GB, 274 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000744,W04,snap-000744,rentals,prod,3.82,"76 GB, 274 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000745,W04,snap-000745,data-platform,prod,14.78,"296 GB, 272 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000746,W04,snap-000746,ml-personalization,prod,29.49,"590 GB, 272 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000747,W04,snap-000747,web-mobile,prod,2.67,"53 GB, 271 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000749,W04,snap-000749,ml-personalization,prod,31.25,"625 GB, 264 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00074e,W04,snap-00074e,ml-personalization,prod,37.52,"750 GB, 252 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000751,W04,snap-000751,,,2.22,"44 GB, 237 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000752,W04,snap-000752,rentals,prod,20.31,"406 GB, 235 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000753,W04,snap-000753,corporate-it,prod,5.2,"104 GB, 235 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000754,W04,snap-000754,,,26.99,"540 GB, 233 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000755,W04,snap-000755,data-platform,prod,3.29,"66 GB, 230 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000759,W04,snap-000759,web-mobile,prod,39.79,"796 GB, 221 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00075c,W04,snap-00075c,,,4.69,"94 GB, 214 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00075d,W04,snap-00075d,web-mobile,prod,9.3,"186 GB, 212 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00075e,W04,snap-00075e,data-platform,prod,33.67,"673 GB, 206 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-00075f,W04,snap-00075f,,,14.44,"289 GB, 204 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000763,W04,snap-000763,ml-personalization,prod,28.38,"568 GB, 199 days old, no retention tag","Confirm with owner, then delete"
+W04-snap-000766,W04,snap-000766,web-mobile,prod,16.07,"321 GB, 196 days old, no retention tag","Confirm with owner, then delete"

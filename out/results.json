@@ -1,0 +1,329 @@
+{
+  "as_of": "2026-11-30",
+  "allocation_last_month": {
+    "month": "2026-11",
+    "total_cost": 202345.99,
+    "share_by_method": {
+      "account": 0.1332,
+      "shared split": 0.0018,
+      "tag": 0.8651
+    },
+    "account_fallback_accuracy": 0.9147,
+    "allocated_by_unit": {
+      "ml-personalization": 48052.13,
+      "lift-tickets": 29312.7,
+      "data-platform": 26344.3,
+      "payments": 24215.77,
+      "corporate-it": 23777.02,
+      "rentals": 19763.17,
+      "web-mobile": 16261.92,
+      "lodging": 14618.98
+    }
+  },
+  "allocation_all": {
+    "month": "all",
+    "total_cost": 4119849.46,
+    "share_by_method": {
+      "account": 0.1854,
+      "shared split": 0.0021,
+      "tag": 0.8125
+    },
+    "account_fallback_accuracy": 0.8578,
+    "allocated_by_unit": {
+      "lift-tickets": 634222.63,
+      "data-platform": 609965.86,
+      "corporate-it": 540393.33,
+      "rentals": 515988.92,
+      "ml-personalization": 496449.25,
+      "payments": 478728.26,
+      "web-mobile": 437356.1,
+      "lodging": 406745.1
+    }
+  },
+  "waste": {
+    "by_rule": {
+      "W01": {
+        "findings": 12,
+        "monthly_savings": 4483.76
+      },
+      "W02": {
+        "findings": 25,
+        "monthly_savings": 3551.16
+      },
+      "W03": {
+        "findings": 71,
+        "monthly_savings": 1218.0
+      },
+      "W04": {
+        "findings": 108,
+        "monthly_savings": 2012.25
+      },
+      "W05": {
+        "findings": 92,
+        "monthly_savings": 27117.8
+      },
+      "W06": {
+        "findings": 14,
+        "monthly_savings": 44.14
+      }
+    },
+    "monthly_savings_deduped": 37512.15,
+    "grade": {
+      "W01": {
+        "found": 12,
+        "planted_active": 12,
+        "true_positives": 12,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "W02": {
+        "found": 25,
+        "planted_active": 26,
+        "true_positives": 25,
+        "precision": 1.0,
+        "recall": 0.962
+      },
+      "W03": {
+        "found": 71,
+        "planted_active": 71,
+        "true_positives": 71,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "W04": {
+        "found": 108,
+        "planted_active": 108,
+        "true_positives": 108,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "W05": {
+        "found": 92,
+        "planted_active": 109,
+        "true_positives": 81,
+        "precision": 0.88,
+        "recall": 0.743
+      },
+      "W06": {
+        "found": 14,
+        "planted_active": 17,
+        "true_positives": 14,
+        "precision": 1.0,
+        "recall": 0.824
+      }
+    }
+  },
+  "forecast": {
+    "backtest_mape_all": {
+      "seasonal_plus_ai_driver": 0.0639,
+      "seasonal_total": 0.0993,
+      "naive": 0.1005
+    },
+    "backtest_mape_since_jun_2026": {
+      "seasonal_plus_ai_driver": 0.0593,
+      "naive": 0.0862,
+      "seasonal_total": 0.1123
+    },
+    "interval_ratio_q10_q90": [
+      0.96,
+      1.1608
+    ],
+    "forecast": [
+      {
+        "month": "2026-12",
+        "p50": 225450.51,
+        "p10": 204286.34,
+        "p90": 268202.44,
+        "ai_p50": 46715.98,
+        "base_p50": 178734.54
+      },
+      {
+        "month": "2027-01",
+        "p50": 238541.88,
+        "p10": 215805.4,
+        "p90": 283960.16,
+        "ai_p50": 50749.24,
+        "base_p50": 187792.64
+      },
+      {
+        "month": "2027-02",
+        "p50": 231250.92,
+        "p10": 207757.43,
+        "p90": 276058.45,
+        "ai_p50": 54782.5,
+        "base_p50": 176468.41
+      },
+      {
+        "month": "2027-03",
+        "p50": 236753.61,
+        "p10": 211991.36,
+        "p90": 283007.38,
+        "ai_p50": 58815.76,
+        "base_p50": 177937.84
+      },
+      {
+        "month": "2027-04",
+        "p50": 220263.35,
+        "p10": 195112.07,
+        "p90": 264427.31,
+        "ai_p50": 62849.03,
+        "base_p50": 157414.33
+      },
+      {
+        "month": "2027-05",
+        "p50": 221988.06,
+        "p10": 195719.14,
+        "p90": 266990.82,
+        "ai_p50": 66882.29,
+        "base_p50": 155105.77
+      },
+      {
+        "month": "2027-06",
+        "p50": 218489.58,
+        "p10": 192360.61,
+        "p90": 262929.86,
+        "ai_p50": 66882.29,
+        "base_p50": 151607.3
+      },
+      {
+        "month": "2027-07",
+        "p50": 226619.44,
+        "p10": 200165.27,
+        "p90": 272366.84,
+        "ai_p50": 66882.29,
+        "base_p50": 159737.15
+      },
+      {
+        "month": "2027-08",
+        "p50": 229100.16,
+        "p10": 202546.76,
+        "p90": 275246.41,
+        "ai_p50": 66882.29,
+        "base_p50": 162217.87
+      },
+      {
+        "month": "2027-09",
+        "p50": 220800.32,
+        "p10": 194578.91,
+        "p90": 265612.11,
+        "ai_p50": 66882.29,
+        "base_p50": 153918.03
+      },
+      {
+        "month": "2027-10",
+        "p50": 225886.61,
+        "p10": 199461.75,
+        "p90": 271516.18,
+        "ai_p50": 66882.29,
+        "base_p50": 159004.32
+      },
+      {
+        "month": "2027-11",
+        "p50": 231355.64,
+        "p10": 204712.02,
+        "p90": 277864.53,
+        "ai_p50": 66882.29,
+        "base_p50": 164473.35
+      }
+    ],
+    "next_12_months_p50": 2726500.07,
+    "next_12_months_p10": 2424497.05,
+    "next_12_months_p90": 3268182.48
+  },
+  "commitments": {
+    "assumed_discount": 0.28,
+    "existing_commit_per_hour": 35.78,
+    "cleanup_removes_on_demand_per_hour": 49.63,
+    "recommended_commit_per_hour": 102.56,
+    "additional_to_buy_per_hour": 66.78,
+    "recommended": {
+      "p10": {
+        "annual_savings": 349387.73,
+        "utilization": 1.0,
+        "unused_commitment": 0.0
+      },
+      "p50": {
+        "annual_savings": 349387.73,
+        "utilization": 1.0,
+        "unused_commitment": 0.0
+      },
+      "p90": {
+        "annual_savings": 349387.73,
+        "utilization": 1.0,
+        "unused_commitment": 0.0
+      }
+    },
+    "sized_before_cleanup_per_hour": 137.52,
+    "sized_before_cleanup": {
+      "p10": {
+        "annual_savings": 137973.84,
+        "utilization": 0.8025,
+        "unused_commitment": 237967.89
+      },
+      "p50": {
+        "annual_savings": 455223.81,
+        "utilization": 0.9921,
+        "unused_commitment": 9547.91
+      },
+      "p90": {
+        "annual_savings": 468484.8,
+        "utilization": 1.0,
+        "unused_commitment": 0.0
+      }
+    },
+    "trough_factor_by_month": {
+      "1": 0.944,
+      "2": 0.984,
+      "3": 0.96,
+      "4": 0.983,
+      "5": 0.983,
+      "6": 0.976,
+      "7": 0.956,
+      "8": 0.963,
+      "9": 0.981,
+      "10": 0.979,
+      "11": 0.985,
+      "12": 0.978
+    }
+  },
+  "logs": {
+    "splunk_gb_last_12_months": 133284.0,
+    "moved_gb_per_year": 99963.0,
+    "snowflake_storage_tb_steady_state": 19.5,
+    "snowflake_storage_cost": 5389.0,
+    "snowflake_compute_cost": 5475.0,
+    "assumptions": {
+      "keep_in_splunk_share": 0.25,
+      "snowflake_storage_per_tb_month": 23.0,
+      "compression_ratio": 5.0,
+      "retention_months": 12,
+      "credit_price": 3.0,
+      "load_credits_per_day": 2.0,
+      "query_credits_per_day": 3.0,
+      "splunk_price_in_bill": 0.4
+    },
+    "sensitivity": [
+      {
+        "splunk_price_per_gb": 0.25,
+        "splunk_annual_cost_today": 33321.0,
+        "splunk_cost_avoided": 24991.0,
+        "snowflake_annual_cost": 10864.0,
+        "net_annual_savings": 14127.0
+      },
+      {
+        "splunk_price_per_gb": 0.4,
+        "splunk_annual_cost_today": 53314.0,
+        "splunk_cost_avoided": 39985.0,
+        "snowflake_annual_cost": 10864.0,
+        "net_annual_savings": 29122.0
+      },
+      {
+        "splunk_price_per_gb": 0.6,
+        "splunk_annual_cost_today": 79970.0,
+        "splunk_cost_avoided": 59978.0,
+        "snowflake_annual_cost": 10864.0,
+        "net_annual_savings": 49114.0
+      }
+    ]
+  }
+}
